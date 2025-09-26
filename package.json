@@ -1,0 +1,20 @@
+{
+    "name": "ru.leopotam.ecsproto.conditionalsystems",
+    "author": "Leopotam",
+    "displayName": "LeoECS Proto Conditional Systems",
+    "description": "LeoECS Proto Conditional Systems - Группировка систем в блоки с условным выполнением.",
+    "unity": "2021.3",
+    "version": "2025.9.4",
+    "keywords": [
+        "leoecs",
+        "proto",
+        "conditional",
+        "systems",
+        "performance"
+    ],
+    "dependencies": {},
+    "repository": {
+        "type": "git",
+        "url": "https://gitverse.ru/leopotam/ecsproto.conditionalsystems.git"
+    }
+}
